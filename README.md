@@ -30,13 +30,6 @@ I am a Business Information System student at Politeknik Negeri Malang who is st
 
 
 
-# 📊 GitHub Stats:
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Apip2pipp&theme=merko&hide_border=true&include_all_commits=false&count_private=false" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Apip2pipp&theme=merko&hide_border=true&include_all_commits=false&count_private=false&layout=compact" />
-</p>
-
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
