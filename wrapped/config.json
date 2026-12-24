@@ -1,0 +1,16 @@
+{
+  "login": "apip2pipp",
+  "displayName": "Apiip",
+  "tagline": "Business Information System @ Polinema · Code & Data, Malang.",
+  "year": null,
+  "journeyTitle": "Journey & highlights",
+  "journeyLabel": "SO FAR",
+  "journey": [
+    { "name": "Polinema", "role": "Business Information System", "period": "2023 to now", "badge": "NOW" },
+    { "name": "DBS Coding Camp", "role": "Dicoding Foundation", "period": "2026" },
+    { "name": "Freelance Dev", "role": "Web & Mobile Apps", "period": "2024 to now" },
+    { "name": "IBM SkillsBuild", "role": "IBM Granite AI & Data", "period": "2025" },
+    { "name": "Komdigi FGA", "role": "Project Management", "period": "2025" },
+    { "name": "Dicoding", "role": "ML, AI & Literacy", "period": "2025" }
+  ]
+}
